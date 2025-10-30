@@ -1,0 +1,13 @@
+My_position (2, 8)
+UP (1, 8)
+UP (0, 8)
+Pick_up_BLUE_key
+Locate_human: (5, 4)
+Move_to_Human:
+DOWN (1, 8)
+DOWN (2, 8)
+LEFT (2, 7)
+LEFT (2, 6)
+LEFT (2, 5)
+LEFT (2, 4)
+Unlock_BLUE_door

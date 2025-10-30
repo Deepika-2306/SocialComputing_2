@@ -1,0 +1,13 @@
+My_position (10, 9)
+LEFT (10, 8)
+LEFT (10, 7)
+LEFT (10, 6)
+LEFT (10, 5)
+Pick_up_YELLOW_key
+Locate_human: (6, 5)
+Move_to_Human:
+UP (9, 5)
+UP (8, 5)
+UP (7, 5)
+UP (6, 5)
+Drop_YELLOW_key

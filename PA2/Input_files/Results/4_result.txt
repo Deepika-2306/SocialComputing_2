@@ -1,0 +1,20 @@
+My_position (2, 2)
+LEFT (2, 1)
+UP (1, 1)
+Pick_up_BLUE_key
+LEFT (1, 0)
+Pick_up_RED_key
+Locate_human: (4, 7)
+Move_to_Human:
+DOWN (2, 0)
+RIGHT (2, 1)
+RIGHT (2, 2)
+RIGHT (2, 3)
+RIGHT (2, 4)
+RIGHT (2, 5)
+DOWN (3, 5)
+Unlock_BLUE_door
+DOWN (4, 5)
+RIGHT (4, 6)
+RIGHT (4, 7)
+Drop_RED_key
